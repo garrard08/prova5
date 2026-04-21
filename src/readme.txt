@@ -15,5 +15,8 @@ quinto commit us feature/001
 ----- step 6
 commit su feature/001-2
 
---- step 9
-TODO DELETE STEP 9
+----- step 7
+TO DELETE: commit su feature/001-2
+
+----- step 9
+DA MANTENERE
