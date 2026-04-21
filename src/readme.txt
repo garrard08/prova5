@@ -12,3 +12,5 @@ quarto commit su feature/001
 
 ----- step 5
 quinto commit us feature/001
+----- step 6
+commit su feature/001-2
