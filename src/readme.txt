@@ -17,3 +17,6 @@ commit su feature/001-2
 
 ----- step 10
 001
+
+----- step 12
+feature/001
