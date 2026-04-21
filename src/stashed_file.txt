@@ -1,0 +1,3 @@
+questo file viene fatto a metà poi verrà stashato per vedere come funziona.
+
+ora questo file è completo
